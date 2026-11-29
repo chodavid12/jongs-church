@@ -1,7 +1,15 @@
 {
-  "updated": "2026-11-26",
-  "count": 208,
+  "updated": "2026-11-29",
+  "count": 209,
   "items": [
+    {
+      "date": "2026-11-29",
+      "year": "2026",
+      "path": "bulletins/2026/2026-11-29.pdf",
+      "type": "PDF",
+      "category": "sunday",
+      "title": "주일 주보"
+    },
     {
       "date": "2026-11-22",
       "year": "2026",
