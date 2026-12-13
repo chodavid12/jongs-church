@@ -7,7 +7,7 @@ import { createHash } from "node:crypto";
 import { join } from "node:path";
 
 const ROOT = process.cwd();
-const HTML_FILES = ["index.html", "about.html", "worship.html", "life.html", "news.html", "admin.html"];
+const HTML_FILES = ["index.html", "about.html", "worship.html", "life.html", "news.html", "bulletin.html", "finance.html", "admin.html"];
 
 // 자산 목록: css/style.css + js 폴더의 최상위 .js (vendor 제외 — 라이브러리는 자체 버전)
 const assets = ["css/style.css"];
